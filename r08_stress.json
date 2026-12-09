@@ -1,0 +1,47 @@
+[
+ {
+  "side_slope_limit": 0.8,
+  "max_centreline_cutfill_m": 20,
+  "end_exemption_m": 150,
+  "search_gmax": 0.118,
+  "result": "NO_PATH"
+ },
+ {
+  "side_slope_limit": 1.0,
+  "max_centreline_cutfill_m": 20,
+  "end_exemption_m": 60,
+  "search_gmax": 0.118,
+  "result": "NO_PATH"
+ },
+ {
+  "side_slope_limit": 1.0,
+  "max_centreline_cutfill_m": 20,
+  "end_exemption_m": 150,
+  "search_gmax": 0.118,
+  "result": "NO_PATH"
+ },
+ {
+  "side_slope_limit": 1.2,
+  "max_centreline_cutfill_m": 20,
+  "end_exemption_m": 150,
+  "search_gmax": 0.118,
+  "result": "NO_PATH"
+ },
+ {
+  "side_slope_limit": 1.5,
+  "max_centreline_cutfill_m": 25,
+  "end_exemption_m": 150,
+  "search_gmax": 0.118,
+  "result": "PATH",
+  "length_m": 3478.7,
+  "footprint_max_fill_m": 92.92,
+  "footprint_max_cut_m": 20.43,
+  "batter_unclosed_points": 753,
+  "failed_tests": [
+   "natural_terrain_grade_le_12 (no earthworks)",
+   "footprint_cut_fill_le_20m",
+   "batters_close_within_70m",
+   "accepted_trail_clear_ge_5m_away_from_ends"
+  ]
+ }
+]

@@ -1,0 +1,1196 @@
+{
+ "candidates": {
+  "R08-FULL": {
+   "length_m": 3504.8,
+   "design_max_adjacent_grade_pct": 11.5,
+   "design_max_rolling100_grade_pct": 11.5,
+   "design_intervals_over_12pct_adjacent_m": [],
+   "design_intervals_over_12pct_rolling_m": [],
+   "terrain_max_adjacent_grade_pct": 216.4,
+   "terrain_max_rolling100_grade_pct": 21.6,
+   "terrain_intervals_over_12pct_adjacent_m": [
+    [
+     59.9,
+     134.7
+    ],
+    [
+     244.6,
+     289.5
+    ],
+    [
+     324.4,
+     409.3
+    ],
+    [
+     658.9,
+     663.9
+    ],
+    [
+     853.6,
+     898.6
+    ],
+    [
+     903.6,
+     918.5
+    ],
+    [
+     923.5,
+     993.4
+    ],
+    [
+     1053.4,
+     1148.2
+    ],
+    [
+     1253.1,
+     1268.0
+    ],
+    [
+     1347.9,
+     1427.8
+    ],
+    [
+     1432.8,
+     1447.8
+    ],
+    [
+     1492.7,
+     1552.6
+    ],
+    [
+     1557.6,
+     1572.6
+    ],
+    [
+     1632.5,
+     1687.4
+    ],
+    [
+     1712.4,
+     1722.4
+    ],
+    [
+     1737.4,
+     1752.4
+    ],
+    [
+     1762.3,
+     1772.3
+    ],
+    [
+     1792.3,
+     1797.3
+    ],
+    [
+     1937.1,
+     2011.9
+    ],
+    [
+     2016.9,
+     2026.9
+    ],
+    [
+     2031.9,
+     2096.8
+    ],
+    [
+     2216.6,
+     2226.6
+    ],
+    [
+     2256.6,
+     2266.6
+    ],
+    [
+     2406.4,
+     2506.2
+    ],
+    [
+     2561.1,
+     2626.0
+    ],
+    [
+     2740.9,
+     2745.9
+    ],
+    [
+     2785.8,
+     2800.8
+    ],
+    [
+     2910.6,
+     2925.6
+    ],
+    [
+     3005.5,
+     3080.4
+    ],
+    [
+     3200.2,
+     3265.1
+    ],
+    [
+     3419.9,
+     3449.9
+    ]
+   ],
+   "centreline_invalid_terrain_samples": 0,
+   "min_turn_radius_m": 37.4,
+   "min_radius_at_chainage_m": 54.9,
+   "centreline_max_cut_m": 11.57,
+   "centreline_max_fill_m": 11.57,
+   "footprint_max_cut_m": 19.8,
+   "footprint_max_fill_m": 92.93,
+   "footprint_area_m2": 135740,
+   "cut_volume_m3_approx": 96448,
+   "fill_volume_m3_approx": 751066,
+   "footprint_nonland_points": 0,
+   "batter_conflict_area_m2": 0,
+   "batter_unclosed_points": 603,
+   "water_clearance_footprint_edge": {
+    "river_m": 29.2,
+    "pond_m": 2781.5,
+    "coast_m": 42.0
+   },
+   "assets": {
+    "trail_min_m": 0.2,
+    "trail_min_beyond_60m_of_ends_m": 0.2,
+    "helipad_centre_min_m": 22.7,
+    "shelter_centre_min_m": 50.6,
+    "access_connectors_min_m": 255.7,
+    "footbridges_min_m": 270.0
+   },
+   "other_road_crossings": {},
+   "self_crossings": [],
+   "mandatory_point_miss_m": {
+    "(740, -3596)": 0.0,
+    "(1440, -896)": 0.0
+   },
+   "tests": {
+    "adjacent_grade_le_12 (design profile)": "PASS",
+    "rolling100_grade_le_12 (design profile)": "PASS",
+    "natural_terrain_grade_le_12 (no earthworks)": "FAIL",
+    "turn_radius_ge_25m": "PASS",
+    "centreline_cut_fill_le_20m": "PASS",
+    "footprint_cut_fill_le_20m": "FAIL",
+    "batters_close_within_70m": "FAIL",
+    "no_switchback_batter_conflict": "PASS",
+    "river_clearance_ge_10m": "PASS",
+    "pond_clearance_ge_10m": "PASS",
+    "coast_clearance_ge_10m": "PASS",
+    "footprint_all_G0_land": "PASS",
+    "mandatory_endpoints_and_junctions": "PASS",
+    "no_unplanned_road_or_self_crossing": "PASS",
+    "accepted_trail_clear_ge_5m_away_from_ends": "FAIL",
+    "helipad_shelter_bridges_connectors_clear_ge_10m": "PASS",
+    "vehicle_physics_drive_test": "UNVERIFIED",
+    "collision_and_road_mesh": "UNVERIFIED",
+    "browser_webgl_visual": "UNVERIFIED",
+    "traffic_AI_and_navigation": "UNVERIFIED",
+    "drainage_slope_stability_retaining_design": "UNVERIFIED",
+    "sight_distance_and_superelevation": "UNVERIFIED",
+    "10m_raster_regrade_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_rolling100_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_rolling100_le_12": "PASS",
+    "road_mesh_surface_built_and_reloaded": "UNVERIFIED",
+    "junction_layout_angle_and_crossfall": "UNVERIFIED",
+    "M2_vegetation_clearing_design_and_visual": "UNVERIFIED"
+   },
+   "deviation_from_original_layout_m": {
+    "max": 314.2,
+    "mean": 97.3
+   },
+   "other_road_min_distance_beyond_60m_of_ends_m": 59.9,
+   "overlap_with_M3_7_sidecar_changes_points": 0,
+   "bridge": "none designed; candidate footprint does not touch river, pond or sea",
+   "raster_10m_regrade": {
+    "as_designed": {
+     "bed_half_width_m": 5.5,
+     "max_adjacent_pct": 25.36,
+     "max_rolling100_pct": 12.24,
+     "length_over_12pct_adjacent_m": 1033,
+     "max_abs_cell_change_m": 200.03
+    },
+    "widened_bed_plus_7m": {
+     "bed_half_width_m": 12.5,
+     "max_adjacent_pct": 14.27,
+     "max_rolling100_pct": 11.71,
+     "length_over_12pct_adjacent_m": 549,
+     "max_abs_cell_change_m": 204.7
+    }
+   },
+   "M2_instances_inside_footprint": {
+    "High": {
+     "coconut": 219,
+     "broadleaf": 690,
+     "bamboo": 2,
+     "shrub": 1168,
+     "grass": 7679
+    },
+    "Emergency": {
+     "coconut": 58,
+     "broadleaf": 168,
+     "bamboo": 1,
+     "shrub": 278,
+     "grass": 0
+    }
+   }
+  },
+  "R08-VP-A": {
+   "length_m": 2424.7,
+   "design_max_adjacent_grade_pct": 11.5,
+   "design_max_rolling100_grade_pct": 11.5,
+   "design_intervals_over_12pct_adjacent_m": [],
+   "design_intervals_over_12pct_rolling_m": [],
+   "terrain_max_adjacent_grade_pct": 39.9,
+   "terrain_max_rolling100_grade_pct": 15.5,
+   "terrain_intervals_over_12pct_adjacent_m": [
+    [
+     40.0,
+     99.9
+    ],
+    [
+     164.9,
+     169.9
+    ],
+    [
+     224.9,
+     244.9
+    ],
+    [
+     264.9,
+     269.9
+    ],
+    [
+     294.9,
+     304.9
+    ],
+    [
+     334.9,
+     339.9
+    ],
+    [
+     374.9,
+     379.9
+    ],
+    [
+     404.9,
+     414.9
+    ],
+    [
+     684.9,
+     689.9
+    ],
+    [
+     879.9,
+     894.9
+    ],
+    [
+     1074.9,
+     1089.9
+    ],
+    [
+     1119.9,
+     1129.9
+    ],
+    [
+     1159.9,
+     1179.9
+    ],
+    [
+     1239.9,
+     1249.9
+    ],
+    [
+     1279.9,
+     1289.9
+    ],
+    [
+     1309.8,
+     1319.8
+    ],
+    [
+     1419.8,
+     1479.8
+    ],
+    [
+     1484.8,
+     1489.8
+    ],
+    [
+     1499.8,
+     1504.8
+    ],
+    [
+     1519.8,
+     1574.8
+    ],
+    [
+     1794.8,
+     1864.7
+    ],
+    [
+     2149.7,
+     2169.7
+    ]
+   ],
+   "centreline_invalid_terrain_samples": 0,
+   "min_turn_radius_m": 37.3,
+   "min_radius_at_chainage_m": 60.0,
+   "centreline_max_cut_m": 2.23,
+   "centreline_max_fill_m": 2.23,
+   "footprint_max_cut_m": 3.39,
+   "footprint_max_fill_m": 3.01,
+   "footprint_area_m2": 32728,
+   "cut_volume_m3_approx": 15214,
+   "fill_volume_m3_approx": 8586,
+   "footprint_nonland_points": 0,
+   "batter_conflict_area_m2": 0,
+   "batter_unclosed_points": 0,
+   "water_clearance_footprint_edge": {
+    "river_m": 279.7,
+    "pond_m": 2873.0,
+    "coast_m": 144.3
+   },
+   "assets": {
+    "trail_min_m": 933.8,
+    "trail_min_beyond_60m_of_ends_m": 933.8,
+    "helipad_centre_min_m": 1345.9,
+    "shelter_centre_min_m": 1305.4,
+    "access_connectors_min_m": 1006.7,
+    "footbridges_min_m": 1012.9
+   },
+   "other_road_crossings": {},
+   "self_crossings": [],
+   "mandatory_point_miss_m": {
+    "(1280, -2286)": 0.0,
+    "(1440, -896)": 0.0
+   },
+   "tests": {
+    "adjacent_grade_le_12 (design profile)": "PASS",
+    "rolling100_grade_le_12 (design profile)": "PASS",
+    "natural_terrain_grade_le_12 (no earthworks)": "FAIL",
+    "turn_radius_ge_25m": "PASS",
+    "centreline_cut_fill_le_20m": "PASS",
+    "footprint_cut_fill_le_20m": "PASS",
+    "batters_close_within_70m": "PASS",
+    "no_switchback_batter_conflict": "PASS",
+    "river_clearance_ge_10m": "PASS",
+    "pond_clearance_ge_10m": "PASS",
+    "coast_clearance_ge_10m": "PASS",
+    "footprint_all_G0_land": "PASS",
+    "mandatory_endpoints_and_junctions": "PASS",
+    "no_unplanned_road_or_self_crossing": "PASS",
+    "accepted_trail_clear_ge_5m_away_from_ends": "PASS",
+    "helipad_shelter_bridges_connectors_clear_ge_10m": "PASS",
+    "original_summit_endpoint_preserved": "FAIL",
+    "terminus_turnaround_pad_design": "UNVERIFIED",
+    "walking_link_from_new_terminus_to_summit": "UNVERIFIED",
+    "vehicle_physics_drive_test": "UNVERIFIED",
+    "collision_and_road_mesh": "UNVERIFIED",
+    "browser_webgl_visual": "UNVERIFIED",
+    "traffic_AI_and_navigation": "UNVERIFIED",
+    "drainage_slope_stability_retaining_design": "UNVERIFIED",
+    "sight_distance_and_superelevation": "UNVERIFIED",
+    "10m_raster_regrade_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_rolling100_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_rolling100_le_12": "PASS",
+    "road_mesh_surface_built_and_reloaded": "UNVERIFIED",
+    "junction_layout_angle_and_crossfall": "UNVERIFIED",
+    "M2_vegetation_clearing_design_and_visual": "UNVERIFIED"
+   },
+   "deviation_from_original_layout_m": {
+    "max": 476.5,
+    "mean": 178.6
+   },
+   "other_road_min_distance_beyond_60m_of_ends_m": 61.7,
+   "overlap_with_M3_7_sidecar_changes_points": 0,
+   "new_terminus_xz_m": [
+    1280,
+    -2286
+   ],
+   "new_terminus_elevation_m": 247.9,
+   "bridge": "none designed; candidate footprint does not touch river, pond or sea",
+   "raster_10m_regrade": {
+    "as_designed": {
+     "bed_half_width_m": 5.5,
+     "max_adjacent_pct": 22.55,
+     "max_rolling100_pct": 12.1,
+     "length_over_12pct_adjacent_m": 575,
+     "max_abs_cell_change_m": 3.34
+    },
+    "widened_bed_plus_7m": {
+     "bed_half_width_m": 12.5,
+     "max_adjacent_pct": 13.82,
+     "max_rolling100_pct": 11.65,
+     "length_over_12pct_adjacent_m": 260,
+     "max_abs_cell_change_m": 4.95
+    }
+   },
+   "M2_instances_inside_footprint": {
+    "High": {
+     "coconut": 55,
+     "broadleaf": 190,
+     "bamboo": 0,
+     "shrub": 290,
+     "grass": 1825
+    },
+    "Emergency": {
+     "coconut": 15,
+     "broadleaf": 49,
+     "bamboo": 0,
+     "shrub": 74,
+     "grass": 0
+    }
+   }
+  },
+  "R08-VP-B": {
+   "length_m": 2137.6,
+   "design_max_adjacent_grade_pct": 11.5,
+   "design_max_rolling100_grade_pct": 11.5,
+   "design_intervals_over_12pct_adjacent_m": [],
+   "design_intervals_over_12pct_rolling_m": [],
+   "terrain_max_adjacent_grade_pct": 76.5,
+   "terrain_max_rolling100_grade_pct": 15.9,
+   "terrain_intervals_over_12pct_adjacent_m": [
+    [
+     39.9,
+     99.8
+    ],
+    [
+     159.7,
+     229.7
+    ],
+    [
+     234.7,
+     239.7
+    ],
+    [
+     264.6,
+     269.6
+    ],
+    [
+     444.5,
+     454.5
+    ],
+    [
+     479.4,
+     484.4
+    ],
+    [
+     514.4,
+     519.4
+    ],
+    [
+     544.4,
+     554.4
+    ],
+    [
+     579.3,
+     584.3
+    ],
+    [
+     604.3,
+     614.3
+    ],
+    [
+     669.2,
+     684.2
+    ],
+    [
+     704.2,
+     719.2
+    ],
+    [
+     814.1,
+     829.1
+    ],
+    [
+     849.1,
+     859.1
+    ],
+    [
+     924.0,
+     934.0
+    ],
+    [
+     954.0,
+     968.9
+    ],
+    [
+     988.9,
+     1003.9
+    ],
+    [
+     1088.8,
+     1103.8
+    ],
+    [
+     1163.7,
+     1173.7
+    ],
+    [
+     1243.7,
+     1258.6
+    ],
+    [
+     1273.6,
+     1288.6
+    ],
+    [
+     1428.5,
+     1533.4
+    ],
+    [
+     1618.3,
+     1628.3
+    ],
+    [
+     1633.3,
+     1668.2
+    ],
+    [
+     1738.1,
+     1823.0
+    ],
+    [
+     1992.8,
+     2007.8
+    ]
+   ],
+   "centreline_invalid_terrain_samples": 0,
+   "min_turn_radius_m": 36.4,
+   "min_radius_at_chainage_m": 1818.0,
+   "centreline_max_cut_m": 3.04,
+   "centreline_max_fill_m": 3.04,
+   "footprint_max_cut_m": 4.93,
+   "footprint_max_fill_m": 4.73,
+   "footprint_area_m2": 36604,
+   "cut_volume_m3_approx": 17720,
+   "fill_volume_m3_approx": 24463,
+   "footprint_nonland_points": 0,
+   "batter_conflict_area_m2": 0,
+   "batter_unclosed_points": 0,
+   "water_clearance_footprint_edge": {
+    "river_m": 239.8,
+    "pond_m": 2749.1,
+    "coast_m": 213.5
+   },
+   "assets": {
+    "trail_min_m": 933.8,
+    "trail_min_beyond_60m_of_ends_m": 933.8,
+    "helipad_centre_min_m": 1346.1,
+    "shelter_centre_min_m": 1305.4,
+    "access_connectors_min_m": 1006.3,
+    "footbridges_min_m": 1012.5
+   },
+   "other_road_crossings": {},
+   "self_crossings": [],
+   "mandatory_point_miss_m": {
+    "(1280, -2286)": 0.0,
+    "(1440, -896)": 0.0
+   },
+   "tests": {
+    "adjacent_grade_le_12 (design profile)": "PASS",
+    "rolling100_grade_le_12 (design profile)": "PASS",
+    "natural_terrain_grade_le_12 (no earthworks)": "FAIL",
+    "turn_radius_ge_25m": "PASS",
+    "centreline_cut_fill_le_20m": "PASS",
+    "footprint_cut_fill_le_20m": "PASS",
+    "batters_close_within_70m": "PASS",
+    "no_switchback_batter_conflict": "PASS",
+    "river_clearance_ge_10m": "PASS",
+    "pond_clearance_ge_10m": "PASS",
+    "coast_clearance_ge_10m": "PASS",
+    "footprint_all_G0_land": "PASS",
+    "mandatory_endpoints_and_junctions": "PASS",
+    "no_unplanned_road_or_self_crossing": "PASS",
+    "accepted_trail_clear_ge_5m_away_from_ends": "PASS",
+    "helipad_shelter_bridges_connectors_clear_ge_10m": "PASS",
+    "original_summit_endpoint_preserved": "FAIL",
+    "terminus_turnaround_pad_design": "UNVERIFIED",
+    "walking_link_from_new_terminus_to_summit": "UNVERIFIED",
+    "vehicle_physics_drive_test": "UNVERIFIED",
+    "collision_and_road_mesh": "UNVERIFIED",
+    "browser_webgl_visual": "UNVERIFIED",
+    "traffic_AI_and_navigation": "UNVERIFIED",
+    "drainage_slope_stability_retaining_design": "UNVERIFIED",
+    "sight_distance_and_superelevation": "UNVERIFIED",
+    "10m_raster_regrade_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_rolling100_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_rolling100_le_12": "PASS",
+    "road_mesh_surface_built_and_reloaded": "UNVERIFIED",
+    "junction_layout_angle_and_crossfall": "UNVERIFIED",
+    "M2_vegetation_clearing_design_and_visual": "UNVERIFIED"
+   },
+   "deviation_from_original_layout_m": {
+    "max": 253.3,
+    "mean": 127.7
+   },
+   "other_road_min_distance_beyond_60m_of_ends_m": 55.2,
+   "overlap_with_M3_7_sidecar_changes_points": 0,
+   "new_terminus_xz_m": [
+    1280,
+    -2286
+   ],
+   "new_terminus_elevation_m": 247.9,
+   "bridge": "none designed; candidate footprint does not touch river, pond or sea",
+   "raster_10m_regrade": {
+    "as_designed": {
+     "bed_half_width_m": 5.5,
+     "max_adjacent_pct": 21.83,
+     "max_rolling100_pct": 12.21,
+     "length_over_12pct_adjacent_m": 734,
+     "max_abs_cell_change_m": 5.57
+    },
+    "widened_bed_plus_7m": {
+     "bed_half_width_m": 12.5,
+     "max_adjacent_pct": 13.93,
+     "max_rolling100_pct": 11.66,
+     "length_over_12pct_adjacent_m": 340,
+     "max_abs_cell_change_m": 10.23
+    }
+   },
+   "M2_instances_inside_footprint": {
+    "High": {
+     "coconut": 40,
+     "broadleaf": 132,
+     "bamboo": 0,
+     "shrub": 325,
+     "grass": 2137
+    },
+    "Emergency": {
+     "coconut": 9,
+     "broadleaf": 34,
+     "bamboo": 0,
+     "shrub": 85,
+     "grass": 0
+    }
+   }
+  },
+  "R14-A": {
+   "length_m": 3169.3,
+   "design_max_adjacent_grade_pct": 11.5,
+   "design_max_rolling100_grade_pct": 11.5,
+   "design_intervals_over_12pct_adjacent_m": [],
+   "design_intervals_over_12pct_rolling_m": [],
+   "terrain_max_adjacent_grade_pct": 56.0,
+   "terrain_max_rolling100_grade_pct": 16.5,
+   "terrain_intervals_over_12pct_adjacent_m": [
+    [
+     254.9,
+     274.9
+    ],
+    [
+     409.9,
+     419.9
+    ],
+    [
+     734.8,
+     739.8
+    ],
+    [
+     744.8,
+     754.8
+    ],
+    [
+     759.8,
+     764.8
+    ],
+    [
+     809.8,
+     819.8
+    ],
+    [
+     829.8,
+     834.8
+    ],
+    [
+     2814.4,
+     2829.4
+    ],
+    [
+     2839.4,
+     2854.4
+    ],
+    [
+     2869.4,
+     2879.4
+    ],
+    [
+     2884.4,
+     2889.4
+    ],
+    [
+     2894.4,
+     2924.4
+    ],
+    [
+     2929.4,
+     2934.4
+    ],
+    [
+     2939.4,
+     2949.4
+    ],
+    [
+     2954.4,
+     2969.4
+    ],
+    [
+     2974.4,
+     2984.4
+    ]
+   ],
+   "centreline_invalid_terrain_samples": 0,
+   "min_turn_radius_m": 32.6,
+   "min_radius_at_chainage_m": 1117.5,
+   "centreline_max_cut_m": 2.77,
+   "centreline_max_fill_m": 2.77,
+   "footprint_max_cut_m": 6.23,
+   "footprint_max_fill_m": 5.69,
+   "footprint_area_m2": 35308,
+   "cut_volume_m3_approx": 7816,
+   "fill_volume_m3_approx": 8455,
+   "footprint_nonland_points": 0,
+   "batter_conflict_area_m2": 0,
+   "batter_unclosed_points": 0,
+   "water_clearance_footprint_edge": {
+    "river_m": 207.8,
+    "pond_m": 26.0,
+    "coast_m": 19.2
+   },
+   "assets": {
+    "trail_min_m": 4209.2,
+    "trail_min_beyond_60m_of_ends_m": 4270.3,
+    "helipad_centre_min_m": 5693.1,
+    "shelter_centre_min_m": 5675.7,
+    "access_connectors_min_m": 4205.7,
+    "footbridges_min_m": 4647.7
+   },
+   "other_road_crossings": {},
+   "self_crossings": [],
+   "mandatory_point_miss_m": {
+    "(-1060, 1854)": 0.0,
+    "(-760, 2904)": 0.0,
+    "(40, 4754)": 0.0
+   },
+   "tests": {
+    "adjacent_grade_le_12 (design profile)": "PASS",
+    "rolling100_grade_le_12 (design profile)": "PASS",
+    "natural_terrain_grade_le_12 (no earthworks)": "FAIL",
+    "turn_radius_ge_30m": "PASS",
+    "centreline_cut_fill_le_20m": "PASS",
+    "footprint_cut_fill_le_20m": "PASS",
+    "batters_close_within_70m": "PASS",
+    "no_switchback_batter_conflict": "PASS",
+    "river_clearance_ge_10m": "PASS",
+    "pond_clearance_ge_10m": "PASS",
+    "coast_clearance_ge_10m": "PASS",
+    "footprint_all_G0_land": "PASS",
+    "mandatory_endpoints_and_junctions": "PASS",
+    "no_unplanned_road_or_self_crossing": "PASS",
+    "accepted_trail_clear_ge_5m_away_from_ends": "PASS",
+    "helipad_shelter_bridges_connectors_clear_ge_10m": "PASS",
+    "vehicle_physics_drive_test": "UNVERIFIED",
+    "collision_and_road_mesh": "UNVERIFIED",
+    "browser_webgl_visual": "UNVERIFIED",
+    "traffic_AI_and_navigation": "UNVERIFIED",
+    "drainage_slope_stability_retaining_design": "UNVERIFIED",
+    "sight_distance_and_superelevation": "UNVERIFIED",
+    "10m_raster_regrade_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_rolling100_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_rolling100_le_12": "PASS",
+    "road_mesh_surface_built_and_reloaded": "UNVERIFIED",
+    "junction_layout_angle_and_crossfall": "UNVERIFIED",
+    "M2_vegetation_clearing_design_and_visual": "UNVERIFIED"
+   },
+   "deviation_from_original_layout_m": {
+    "max": 542.6,
+    "mean": 199.0
+   },
+   "other_road_min_distance_beyond_60m_of_ends_m": 35.8,
+   "overlap_with_M3_7_sidecar_changes_points": 0,
+   "bridge": "none designed; candidate footprint does not touch river, pond or sea",
+   "raster_10m_regrade": {
+    "as_designed": {
+     "bed_half_width_m": 5.0,
+     "max_adjacent_pct": 21.85,
+     "max_rolling100_pct": 12.28,
+     "length_over_12pct_adjacent_m": 140,
+     "max_abs_cell_change_m": 6.07
+    },
+    "widened_bed_plus_7m": {
+     "bed_half_width_m": 12.0,
+     "max_adjacent_pct": 13.37,
+     "max_rolling100_pct": 11.66,
+     "length_over_12pct_adjacent_m": 70,
+     "max_abs_cell_change_m": 8.53
+    }
+   },
+   "M2_instances_inside_footprint": {
+    "High": {
+     "coconut": 54,
+     "broadleaf": 152,
+     "bamboo": 0,
+     "shrub": 309,
+     "grass": 2009
+    },
+    "Emergency": {
+     "coconut": 16,
+     "broadleaf": 42,
+     "bamboo": 0,
+     "shrub": 75,
+     "grass": 0
+    }
+   }
+  },
+  "R14-B": {
+   "length_m": 3684.7,
+   "design_max_adjacent_grade_pct": 11.5,
+   "design_max_rolling100_grade_pct": 11.5,
+   "design_intervals_over_12pct_adjacent_m": [],
+   "design_intervals_over_12pct_rolling_m": [],
+   "terrain_max_adjacent_grade_pct": 49.5,
+   "terrain_max_rolling100_grade_pct": 13.8,
+   "terrain_intervals_over_12pct_adjacent_m": [
+    [
+     185.0,
+     200.0
+    ],
+    [
+     205.0,
+     220.0
+    ],
+    [
+     405.0,
+     420.0
+    ],
+    [
+     684.9,
+     689.9
+    ],
+    [
+     804.9,
+     809.9
+    ],
+    [
+     819.9,
+     824.9
+    ],
+    [
+     834.9,
+     849.9
+    ],
+    [
+     3139.7,
+     3144.7
+    ],
+    [
+     3269.7,
+     3274.7
+    ],
+    [
+     3579.7,
+     3594.7
+    ],
+    [
+     3599.7,
+     3604.7
+    ]
+   ],
+   "centreline_invalid_terrain_samples": 0,
+   "min_turn_radius_m": 32.6,
+   "min_radius_at_chainage_m": 1115.9,
+   "centreline_max_cut_m": 2.05,
+   "centreline_max_fill_m": 2.05,
+   "footprint_max_cut_m": 2.68,
+   "footprint_max_fill_m": 2.61,
+   "footprint_area_m2": 40388,
+   "cut_volume_m3_approx": 8692,
+   "fill_volume_m3_approx": 5521,
+   "footprint_nonland_points": 0,
+   "batter_conflict_area_m2": 0,
+   "batter_unclosed_points": 0,
+   "water_clearance_footprint_edge": {
+    "river_m": 419.4,
+    "pond_m": 26.0,
+    "coast_m": 23.1
+   },
+   "assets": {
+    "trail_min_m": 4209.2,
+    "trail_min_beyond_60m_of_ends_m": 4255.7,
+    "helipad_centre_min_m": 5693.1,
+    "shelter_centre_min_m": 5675.7,
+    "access_connectors_min_m": 4205.7,
+    "footbridges_min_m": 4647.7
+   },
+   "other_road_crossings": {},
+   "self_crossings": [],
+   "mandatory_point_miss_m": {
+    "(-1060, 1854)": 0.0,
+    "(-760, 2904)": 0.0,
+    "(40, 4754)": 0.0
+   },
+   "tests": {
+    "adjacent_grade_le_12 (design profile)": "PASS",
+    "rolling100_grade_le_12 (design profile)": "PASS",
+    "natural_terrain_grade_le_12 (no earthworks)": "FAIL",
+    "turn_radius_ge_30m": "PASS",
+    "centreline_cut_fill_le_20m": "PASS",
+    "footprint_cut_fill_le_20m": "PASS",
+    "batters_close_within_70m": "PASS",
+    "no_switchback_batter_conflict": "PASS",
+    "river_clearance_ge_10m": "PASS",
+    "pond_clearance_ge_10m": "PASS",
+    "coast_clearance_ge_10m": "PASS",
+    "footprint_all_G0_land": "PASS",
+    "mandatory_endpoints_and_junctions": "PASS",
+    "no_unplanned_road_or_self_crossing": "PASS",
+    "accepted_trail_clear_ge_5m_away_from_ends": "PASS",
+    "helipad_shelter_bridges_connectors_clear_ge_10m": "PASS",
+    "vehicle_physics_drive_test": "UNVERIFIED",
+    "collision_and_road_mesh": "UNVERIFIED",
+    "browser_webgl_visual": "UNVERIFIED",
+    "traffic_AI_and_navigation": "UNVERIFIED",
+    "drainage_slope_stability_retaining_design": "UNVERIFIED",
+    "sight_distance_and_superelevation": "UNVERIFIED",
+    "10m_raster_regrade_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_rolling100_le_12": "PASS",
+    "10m_raster_regrade_widened_bed_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_rolling100_le_12": "PASS",
+    "road_mesh_surface_built_and_reloaded": "UNVERIFIED",
+    "junction_layout_angle_and_crossfall": "UNVERIFIED",
+    "M2_vegetation_clearing_design_and_visual": "UNVERIFIED"
+   },
+   "deviation_from_original_layout_m": {
+    "max": 148.4,
+    "mean": 46.1
+   },
+   "other_road_min_distance_beyond_60m_of_ends_m": 40.5,
+   "overlap_with_M3_7_sidecar_changes_points": 0,
+   "bridge": "none designed; candidate footprint does not touch river, pond or sea",
+   "raster_10m_regrade": {
+    "as_designed": {
+     "bed_half_width_m": 5.0,
+     "max_adjacent_pct": 19.77,
+     "max_rolling100_pct": 11.57,
+     "length_over_12pct_adjacent_m": 155,
+     "max_abs_cell_change_m": 3.25
+    },
+    "widened_bed_plus_7m": {
+     "bed_half_width_m": 12.0,
+     "max_adjacent_pct": 12.91,
+     "max_rolling100_pct": 11.59,
+     "length_over_12pct_adjacent_m": 45,
+     "max_abs_cell_change_m": 4.09
+    }
+   },
+   "M2_instances_inside_footprint": {
+    "High": {
+     "coconut": 132,
+     "broadleaf": 151,
+     "bamboo": 0,
+     "shrub": 349,
+     "grass": 2296
+    },
+    "Emergency": {
+     "coconut": 30,
+     "broadleaf": 42,
+     "bamboo": 0,
+     "shrub": 86,
+     "grass": 0
+    }
+   }
+  },
+  "R14-C": {
+   "length_m": 3772.0,
+   "design_max_adjacent_grade_pct": 11.5,
+   "design_max_rolling100_grade_pct": 11.5,
+   "design_intervals_over_12pct_adjacent_m": [],
+   "design_intervals_over_12pct_rolling_m": [],
+   "terrain_max_adjacent_grade_pct": 50.9,
+   "terrain_max_rolling100_grade_pct": 14.8,
+   "terrain_intervals_over_12pct_adjacent_m": [
+    [
+     184.9,
+     219.8
+    ],
+    [
+     394.7,
+     429.7
+    ],
+    [
+     729.4,
+     739.4
+    ],
+    [
+     2163.3,
+     2233.2
+    ],
+    [
+     3232.4,
+     3237.4
+    ],
+    [
+     3612.1,
+     3652.1
+    ]
+   ],
+   "centreline_invalid_terrain_samples": 0,
+   "min_turn_radius_m": 32.6,
+   "min_radius_at_chainage_m": 1115.9,
+   "centreline_max_cut_m": 2.47,
+   "centreline_max_fill_m": 2.47,
+   "footprint_max_cut_m": 3.14,
+   "footprint_max_fill_m": 3.28,
+   "footprint_area_m2": 42112,
+   "cut_volume_m3_approx": 10944,
+   "fill_volume_m3_approx": 6975,
+   "footprint_nonland_points": 0,
+   "batter_conflict_area_m2": 0,
+   "batter_unclosed_points": 0,
+   "water_clearance_footprint_edge": {
+    "river_m": 419.3,
+    "pond_m": 25.9,
+    "coast_m": 14.7
+   },
+   "assets": {
+    "trail_min_m": 4209.1,
+    "trail_min_beyond_60m_of_ends_m": 4255.6,
+    "helipad_centre_min_m": 5693.1,
+    "shelter_centre_min_m": 5675.6,
+    "access_connectors_min_m": 4205.7,
+    "footbridges_min_m": 4647.6
+   },
+   "other_road_crossings": {},
+   "self_crossings": [],
+   "mandatory_point_miss_m": {
+    "(-1060, 1854)": 0.0,
+    "(-760, 2904)": 0.0,
+    "(40, 4754)": 0.0
+   },
+   "tests": {
+    "adjacent_grade_le_12 (design profile)": "PASS",
+    "rolling100_grade_le_12 (design profile)": "PASS",
+    "natural_terrain_grade_le_12 (no earthworks)": "FAIL",
+    "turn_radius_ge_30m": "PASS",
+    "centreline_cut_fill_le_20m": "PASS",
+    "footprint_cut_fill_le_20m": "PASS",
+    "batters_close_within_70m": "PASS",
+    "no_switchback_batter_conflict": "PASS",
+    "river_clearance_ge_10m": "PASS",
+    "pond_clearance_ge_10m": "PASS",
+    "coast_clearance_ge_10m": "PASS",
+    "footprint_all_G0_land": "PASS",
+    "mandatory_endpoints_and_junctions": "PASS",
+    "no_unplanned_road_or_self_crossing": "PASS",
+    "accepted_trail_clear_ge_5m_away_from_ends": "PASS",
+    "helipad_shelter_bridges_connectors_clear_ge_10m": "PASS",
+    "vehicle_physics_drive_test": "UNVERIFIED",
+    "collision_and_road_mesh": "UNVERIFIED",
+    "browser_webgl_visual": "UNVERIFIED",
+    "traffic_AI_and_navigation": "UNVERIFIED",
+    "drainage_slope_stability_retaining_design": "UNVERIFIED",
+    "sight_distance_and_superelevation": "UNVERIFIED",
+    "10m_raster_regrade_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_rolling100_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_adjacent_le_12": "FAIL",
+    "10m_raster_regrade_widened_bed_rolling100_le_12": "PASS",
+    "road_mesh_surface_built_and_reloaded": "UNVERIFIED",
+    "junction_layout_angle_and_crossfall": "UNVERIFIED",
+    "M2_vegetation_clearing_design_and_visual": "UNVERIFIED"
+   },
+   "deviation_from_original_layout_m": {
+    "max": 101.5,
+    "mean": 33.9
+   },
+   "other_road_min_distance_beyond_60m_of_ends_m": 40.4,
+   "overlap_with_M3_7_sidecar_changes_points": 0,
+   "bridge": "none designed; candidate footprint does not touch river, pond or sea",
+   "raster_10m_regrade": {
+    "as_designed": {
+     "bed_half_width_m": 5.0,
+     "max_adjacent_pct": 23.66,
+     "max_rolling100_pct": 12.13,
+     "length_over_12pct_adjacent_m": 275,
+     "max_abs_cell_change_m": 3.14
+    },
+    "widened_bed_plus_7m": {
+     "bed_half_width_m": 12.0,
+     "max_adjacent_pct": 13.13,
+     "max_rolling100_pct": 11.66,
+     "length_over_12pct_adjacent_m": 140,
+     "max_abs_cell_change_m": 4.82
+    }
+   },
+   "M2_instances_inside_footprint": {
+    "High": {
+     "coconut": 125,
+     "broadleaf": 175,
+     "bamboo": 0,
+     "shrub": 370,
+     "grass": 2435
+    },
+    "Emergency": {
+     "coconut": 28,
+     "broadleaf": 45,
+     "bamboo": 0,
+     "shrub": 89,
+     "grass": 0
+    }
+   }
+  }
+ },
+ "R08_full_length_stress_tests": [
+  {
+   "side_slope_limit": 0.8,
+   "max_centreline_cutfill_m": 20,
+   "end_exemption_m": 150,
+   "search_gmax": 0.118,
+   "result": "NO_PATH"
+  },
+  {
+   "side_slope_limit": 1.0,
+   "max_centreline_cutfill_m": 20,
+   "end_exemption_m": 60,
+   "search_gmax": 0.118,
+   "result": "NO_PATH"
+  },
+  {
+   "side_slope_limit": 1.0,
+   "max_centreline_cutfill_m": 20,
+   "end_exemption_m": 150,
+   "search_gmax": 0.118,
+   "result": "NO_PATH"
+  },
+  {
+   "side_slope_limit": 1.2,
+   "max_centreline_cutfill_m": 20,
+   "end_exemption_m": 150,
+   "search_gmax": 0.118,
+   "result": "NO_PATH"
+  },
+  {
+   "side_slope_limit": 1.5,
+   "max_centreline_cutfill_m": 25,
+   "end_exemption_m": 150,
+   "search_gmax": 0.118,
+   "result": "PATH",
+   "length_m": 3478.7,
+   "footprint_max_fill_m": 92.92,
+   "footprint_max_cut_m": 20.43,
+   "batter_unclosed_points": 753,
+   "failed_tests": [
+    "natural_terrain_grade_le_12 (no earthworks)",
+    "footprint_cut_fill_le_20m",
+    "batters_close_within_70m",
+    "accepted_trail_clear_ge_5m_away_from_ends"
+   ]
+  }
+ ]
+}
